@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+parking_backend/venv/
+ParkingSystem/venv/
+*.sqlite3
+*.db
+*.log
+*.pot
+*.mo
+
+# Environments
+.env
+.env.*
+
+# Node
+node_modules/
+parking_frontend/node_modules/
+npm-debug.log*
+package-lock.json
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Mac
+.DS_Store
+
+# Builds
+dist/
+build/
+
+# Data and large assets
+data/
+*.pt
+*.pth
+
+# Flask/werkzeug logs
+instance/
+*.cover
+
+# Others
+*.egg-info/
+
+# OS files
+Thumbs.db
+
+# Ignore OneDrive desktop.ini
+desktop.ini
